@@ -1,0 +1,6 @@
+{
+  "name": "ShopSphere",
+  "description": "A modern and professional e-commerce web application front-end built with React, Vite, Tailwind CSS, and React Router.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
