@@ -5,11 +5,11 @@ import { Toaster } from 'react-hot-toast';
 
 export default function Layout() {
   return (
-    <div className="min-h-screen flex flex-col font-sans bg-gray-50/30 text-gray-900">
+    <div className="min-h-screen flex flex-col font-sans bg-[#F8FFF8] text-[#111827]">
       <Toaster 
         position="top-right"
         toastOptions={{
-          className: 'font-sans text-sm font-semibold tracking-wide shadow-xl border border-gray-100',
+          className: 'font-sans text-sm font-semibold tracking-wide shadow-xl border border-[#DCFCE7]',
           style: {
             borderRadius: '16px',
             background: '#ffffff',
@@ -18,7 +18,7 @@ export default function Layout() {
           },
           success: {
             iconTheme: {
-              primary: '#111827',
+              primary: '#16A34A',
               secondary: '#ffffff',
             },
           },

@@ -24,7 +24,7 @@ export default function Products() {
     });
   }, []);
 
-  const categories = ['All', 'Electronics', 'Footwear', 'Apparel', 'Accessories', 'Furniture'];
+  const categories = ['All', 'Fruits & Vegetables', 'Dairy & Bakery', 'Snacks & Beverages', 'Household', 'Pantry Staples'];
 
   const filteredAndSortedProducts = useMemo(() => {
     let result = [...products];
@@ -76,8 +76,8 @@ export default function Products() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
         >
-          <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 font-display">All Products</h1>
-          <p className="mt-3 text-lg md:text-xl text-gray-500">Browse our complete catalogue of premium goods.</p>
+          <h1 className="text-4xl md:text-5xl font-extrabold text-gray-900 font-display">All Groceries</h1>
+          <p className="mt-3 text-lg md:text-xl text-gray-500">Browse our wide selection of fresh foods and everyday essentials.</p>
         </motion.div>
         
         {/* Search & Sort Controls */}

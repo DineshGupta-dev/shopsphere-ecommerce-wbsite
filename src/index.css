@@ -6,16 +6,30 @@
   --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
 }
 
+:root {
+  --brand-primary: #16A34A;
+  --brand-secondary: #DCFCE7;
+  --brand-accent: #F59E0B;
+  --brand-background: #F8FFF8;
+  --brand-text: #111827;
+}
+
 html, body, #root {
   height: 100%;
+  background: var(--brand-background);
+  color: var(--brand-text);
+}
+
+button, input, select, textarea {
+  font: inherit;
 }
 
 /* Glassmorphism helpers */
 .glass {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.45);
 }
 
 .glass-dark {
