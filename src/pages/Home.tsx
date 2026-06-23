@@ -99,7 +99,7 @@ export default function Home() {
             >
               <div className="rounded-[40px] overflow-hidden shadow-[0_30px_80px_rgba(22,163,74,0.12)]">
                 <img
-                  src="/src/assets/supermarket.jpg"
+                  src="https://images.unsplash.com/photo-1604719312566-8912e9227c6a?w=1200"
                   alt="Fresh grocery produce in supermarket"
                   className="w-full h-full object-cover min-h-[420px]"
                 />
